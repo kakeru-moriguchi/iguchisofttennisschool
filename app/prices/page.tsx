@@ -55,9 +55,6 @@ export default function PricesPage() {
             ))}
           </ul>
 
-          <p className="mt-6 text-sm text-slate-500">
-            ※ 表示価格はすべて税込です。
-          </p>
         </div>
       </section>
 

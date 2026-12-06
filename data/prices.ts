@@ -129,7 +129,6 @@ export const specialPrices: SpecialPrice[] = [
 
 /** 料金に関する注意事項 */
 export const priceNotes: string[] = [
-  "表示価格はすべて税込です。",
   "月会費は月4回のレッスンを基本としています。",
   "回数券・単発でのご参加も可能です。まずはお気軽にご相談ください。",
   "上級クラスへのご参加には入会審査があります。",

@@ -100,6 +100,14 @@ export default function Footer() {
         </div>
 
         <p className="mt-10 text-center text-xs text-brand-300">
+          <Link
+            href="/terms"
+            className="inline-flex min-h-[44px] items-center underline underline-offset-4 hover:text-white"
+          >
+            入会規約
+          </Link>
+        </p>
+        <p className="mt-2 text-center text-xs text-brand-300">
           © {year} {siteConfig.name}
         </p>
       </div>

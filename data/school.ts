@@ -79,7 +79,7 @@ export const galleryPhotos: Photo[] = [
   },
   {
     src: "/images/school/coaching.jpg",
-    alt: "井口雄介コーチによる指導風景",
+    alt: "コーチによる指導風景",
     caption: "指導風景",
   },
   {
